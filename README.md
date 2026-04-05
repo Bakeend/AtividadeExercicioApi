@@ -42,7 +42,7 @@ aluno-api/
 
 ### 1️⃣ Clonar o repositório
 ```bash
-git clone https://github.com/seuusuario/aluno-api.git
+git clone https://github.com/Bakeend/AtividadeExercicioApi.git
 cd aluno-api
 ```
 
